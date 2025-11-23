@@ -1,0 +1,28 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  margin-top: 80px;
+}
+
+input {
+  width: 250px;
+  padding: 10px;
+  margin: 8px;
+}
+
+button {
+  width: 250px;
+  padding: 10px;
+  background:#1DA1F2;
+  color:white;
+  border:none;
+  cursor:pointer;
+}
+
+.google {
+  background: #db4437;
+}
+
+.error {
+  color:red;
+}
